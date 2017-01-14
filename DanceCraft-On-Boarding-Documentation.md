@@ -11,6 +11,6 @@ The code will not run without a Kinect plugged into your computer. So be sure th
 The code uses SimpleOpenNI which is the Kinect library for Processing. All the info you need is here: http://shiffman.net/p5/kinect/
 You can download the SimpleOpenNI library from my dropbox here: https://www.dropbox.com/s/98o9aa2s4k9jssa/SimpleOpenNI.zip?dl=0
 
-The Kinect Runtime for Windows is here: https://www.microsoft.com/en-us/download/confirmation.aspx?id=34811
+The Kinect Runtime for Windows is here: https://www.microsoft.com/en-us/download/details.aspx?id=34811
 
 When in doubt, Google it and if you can’t find it, email me!
