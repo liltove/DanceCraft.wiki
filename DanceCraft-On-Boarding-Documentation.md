@@ -1,6 +1,6 @@
 Github account: https://github.com/liltove/DanceCraft
 
-1. You will need to install Processing, VERSION 3.2.1: https://processing.org/download/?processing
+1. You will need to install Processing, VERSION 3.2.3: https://processing.org/download/?processing
 
 2. Run the file: DanceCraftFinal.pde
 
