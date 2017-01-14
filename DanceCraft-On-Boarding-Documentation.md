@@ -1,8 +1,10 @@
 Github account: https://github.com/liltove/DanceCraft
 
-You will need to install Processing, VERSION 2.2.1: https://processing.org/download/?processing
+1. You will need to install Processing, VERSION 3.2.1: https://processing.org/download/?processing
 
-When you run the code in processing, it will have some errors, telling you to install some libraries. Follow the help for Processing on how to install libraries: https://processing.org/tutorials/
+2. Run the file: DanceCraftFinal.pde
+
+3. When you run the code in processing, it will have some errors, telling you to install some libraries. Follow the help for Processing on how to install libraries: https://processing.org/tutorials/
 
 The code will not run without a Kinect plugged into your computer. So be sure the Kinect is attached and that you have whatever libraries you need for your system. (There is a Kinect in the big bookshelf by my desk you may borrow.)
 
